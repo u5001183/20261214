@@ -1,0 +1,17 @@
+{
+  "name": "floating-park-server",
+  "version": "1.0.0",
+  "description": "浮島公園多人答題遊戲伺服器（express + socket.io，不使用資料庫）",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4"
+  }
+}
